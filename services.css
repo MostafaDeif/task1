@@ -1,0 +1,46 @@
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.serviceContainer{
+    width: 1080px;
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 65px;
+
+}
+
+.serviceCard{
+    width: 315px;
+    max-width: 90%;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    
+    gap: 80px;
+    border: #1576D6 1.5px solid;
+    p{
+        color: #2D2D2D;
+        font-weight: 600;
+        font-size: 20px;
+        font-family: sans-serif;
+    }
+}
+
+.serviceProviceder{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.serviceInfo{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
